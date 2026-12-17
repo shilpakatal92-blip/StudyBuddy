@@ -17,8 +17,7 @@ form.addEventListener("submit", function(event) {
 
     // Clear the form
     form.reset();
-    document.getElementById("planner").style.display = "block";
-document.getElementById("planner").scrollIntoView({ behavior: "smooth" });
+    
 });
 document.getElementById('planBtn').addEventListener('click', function() {
   const topicsText = document.getElementById('topics').value.trim();
@@ -48,8 +47,9 @@ document.getElementById('planBtn').addEventListener('click', function() {
     const dayTopics = topics.slice(day * perDay, (day + 1) * perDay);
     if (dayTopics.length === 0) {
       html += '<p><b>Day ' + (day + 1) + ':</b> Revision day</p>';
+      <input type="checkbox" onclick="this.parentElement.style.opacity = this.checked ? 0.5 : 1"> 
     } else {
-      html += '<p><b>Day ' + (day + 1) + ':</b> ' + dayTopics.join(', ') + '</p>';
+      html += '<p><b>Day ' + (day + 1) + ':</b> ' + dayTopics.join(', ') + '</p>'; <input type="checkbox" onclick="this.parentElement.style.opacity = this.checked ? 0.5 : 1"> 
     }
   }
 
