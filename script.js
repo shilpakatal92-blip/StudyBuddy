@@ -17,6 +17,8 @@ form.addEventListener("submit", function(event) {
 
     // Clear the form
     form.reset();
+    document.getElementById("planner").style.display = "block";
+document.getElementById("planner").scrollIntoView({ behavior: "smooth" });
 });
 document.getElementById('planBtn').addEventListener('click', function() {
   const topicsText = document.getElementById('topics').value.trim();
